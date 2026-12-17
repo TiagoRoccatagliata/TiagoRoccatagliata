@@ -4,8 +4,6 @@ Software engineer in Mar del Plata, Argentina. I build business software with AI
 
 **[roccatagliata.dev](https://roccatagliata.dev)** · [LinkedIn](https://www.linkedin.com/in/tiago-roccatagliata/) · [YouTube](https://www.youtube.com/@TiagoRoccatagliata)
 
-Open to remote full-stack roles. Spanish and English, UTC−3.
-
 ## What I work on
 
 **[Agrosistemas](https://roccatagliata.dev/work/agrosistemas.html)** · software developer, 2025 to now\
